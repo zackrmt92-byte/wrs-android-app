@@ -1,0 +1,21 @@
+{
+  "alliance": "WRS",
+  "lead_minutes": 15,
+  "tasks": [
+    {
+      "title": "Bear Trap / Alliance Slot",
+      "utc_time": "01:00",
+      "notes": "Join rallies on time; watch R4 callouts."
+    },
+    {
+      "title": "Foundry / Event Window",
+      "utc_time": "02:00",
+      "notes": "Confirm roster and lane assignments."
+    },
+    {
+      "title": "Afternoon Event Window",
+      "utc_time": "14:00",
+      "notes": "Daily alliance check & prep."
+    }
+  ]
+}
